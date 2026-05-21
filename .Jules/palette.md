@@ -1,0 +1,1 @@
+## 2026-05-21 - Accessible Actions in Tables\n**Learning:** Icon-only action buttons in repeating elements (like a transaction table) need contextual `aria-label` and `title` tags so screen reader users can distinguish them without spatial context.\n**Action:** Inject contextual row data (e.g., description) into the ARIA label when enhancing icon-only buttons in lists.
