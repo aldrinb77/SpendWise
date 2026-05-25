@@ -1,0 +1,3 @@
+## 2024-10-25 - Contextual ARIA labels in data tables
+**Learning:** Adding static aria-labels like "Edit" or "Delete" to buttons in repeating elements (like transaction tables) creates a confusing experience for screen reader users, as they hear identical labels for every row.
+**Action:** Always inject contextual row data (e.g., description or ID) into the aria-label and native `title` attribute for repeating icon-only buttons to ensure they can be distinguished.
