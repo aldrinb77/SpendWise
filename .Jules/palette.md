@@ -1,0 +1,3 @@
+## 2024-03-22 - Add ARIA labels and Focus states to Table Row Actions
+**Learning:** Icon-only action buttons within looping constructs (like data tables) must use dynamic ARIA labels (e.g., \`Edit \${item.description}\`) rather than static ones (e.g., "Edit") so screen reader users can distinguish which row they are interacting with.
+**Action:** Always inject contextual row data into the \`aria-label\` and \`title\` of repeated icon-only actions.
