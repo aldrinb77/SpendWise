@@ -1,0 +1,3 @@
+## 2024-06-07 - Contextual ARIA Labels for Repeating Icon-Only Buttons
+**Learning:** In data-heavy components like the transactions table, repeating icon-only buttons (like "Edit" or "Delete") become indistinguishable to screen reader users if given generic labels like "Edit transaction". They need contextual row data to be meaningful.
+**Action:** When adding ARIA labels to icon-only buttons in repeating elements (tables/lists), always inject contextual row data (e.g., `t.description` or `t.id`) into the label (e.g., `aria-label={\`Edit ${t.description} transaction\`}`) so screen reader users can distinguish between them.
