@@ -111,10 +111,12 @@ export default function ImportPreview({ data: initialData, onCancel }: ImportPre
                   </td>
                   <td className="px-8 py-4 text-center">
                     <button 
+                      aria-label={"Remove item: " + (t.description || "Vendor")}
+                      title={"Remove item: " + (t.description || "Vendor")}
                       onClick={() => handleRemove(i)}
-                      className="h-8 w-8 rounded-xl bg-slate-900/5 border border-slate-900/5 flex items-center justify-center text-slate-900/40 hover:text-rose-500 hover:bg-rose-500/10 transition-all"
+                      className="h-8 w-8 rounded-xl bg-slate-900/5 border border-slate-900/5 flex items-center justify-center text-slate-900/40 hover:text-rose-500 hover:bg-rose-500/10 transition-all focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:outline-none"
                     >
-                      <Trash2 size={12} />
+                      <Trash2 size={12} aria-hidden="true" />
                     </button>
                   </td>
                 </tr>
