@@ -215,7 +215,7 @@ export default function TransactionTable() {
                 onClick={handleAceDelete}
                 className="flex-1 sm:flex-none px-6 py-3 rounded-xl text-[10px] font-black uppercase tracking-widest transition-all text-rose-500/50 hover:text-slate-900 hover:bg-rose-500/80 hover:shadow-[0_0_20px_rgba(244,63,94,0.4)] flex items-center justify-center gap-2"
               >
-                <Trash2 size={12} /> ACE Delete
+                <Trash2 size={12} aria-hidden="true" /> ACE Delete
               </button>
             </div>
           </div>
@@ -268,13 +268,13 @@ export default function TransactionTable() {
                   onClick={clearFilters}
                   className="text-[9px] font-black uppercase tracking-widest text-slate-900/40 hover:text-slate-900 transition-colors flex items-center gap-1.5"
                 >
-                  Clear Terminal <X size={10} />
+                  Clear Terminal <X size={10} aria-hidden="true" />
                 </button>
                 <button 
                   onClick={handleAceDelete}
                   className="px-4 py-2 rounded-xl bg-rose-500/10 text-rose-500 font-black uppercase tracking-widest text-[9px] border border-rose-500/20 hover:bg-rose-500 hover:text-slate-900 transition-all flex items-center gap-2"
                 >
-                  <Trash2 size={12} /> ACE Delete
+                  <Trash2 size={12} aria-hidden="true" /> ACE Delete
                 </button>
               </div>
             </div>
@@ -344,15 +344,19 @@ export default function TransactionTable() {
                               setEditItem(t);
                               setIsEditOpen(true);
                             }}
-                            className="h-8 w-8 rounded-xl bg-slate-900/5 border border-slate-900/5 flex items-center justify-center text-slate-900/40 hover:text-blue-400 hover:border-blue-500/30 transition-all"
+                            aria-label={`Edit transaction: ${t.description || "Vendor"}`}
+                            title={`Edit transaction: ${t.description || "Vendor"}`}
+                            className="h-8 w-8 rounded-xl bg-slate-900/5 border border-slate-900/5 flex items-center justify-center text-slate-900/40 hover:text-blue-400 hover:border-blue-500/30 transition-all focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:outline-none"
                           >
-                             <Pencil size={12} />
+                             <Pencil size={12} aria-hidden="true" />
                           </button>
                           <button 
                             onClick={() => handleDelete(t.id)}
-                            className="h-8 w-8 rounded-xl bg-slate-900/5 border border-slate-900/5 flex items-center justify-center text-slate-900/40 hover:text-rose-500 hover:border-rose-500/30 transition-all"
+                            aria-label={`Delete transaction: ${t.description || "Vendor"}`}
+                            title={`Delete transaction: ${t.description || "Vendor"}`}
+                            className="h-8 w-8 rounded-xl bg-slate-900/5 border border-slate-900/5 flex items-center justify-center text-slate-900/40 hover:text-rose-500 hover:border-rose-500/30 transition-all focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:outline-none"
                           >
-                             <Trash2 size={12} />
+                             <Trash2 size={12} aria-hidden="true" />
                           </button>
                        </div>
                     </td>
