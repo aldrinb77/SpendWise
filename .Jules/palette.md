@@ -1,0 +1,3 @@
+## 2024-05-17 - Contextual ARIA labels in repetitive tables
+**Learning:** For icon-only buttons in repeating elements like data tables (e.g., Edit/Delete), screen reader users hear identical generic labels (like "Edit") for every row, making it impossible to distinguish which item they are acting on without context.
+**Action:** Always inject contextual row data (like the item's name or ID) into the `aria-label` (e.g., `aria-label={"Edit " + item.name}`) to provide necessary context, and apply standard keyboard focus styles (`focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:outline-none`) for keyboard users.
