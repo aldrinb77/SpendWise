@@ -1,0 +1,3 @@
+## 2024-05-19 - Contextual Labels for Repeating Action Buttons
+**Learning:** Icon-only buttons within repeating rows (like table rows) can create significant accessibility issues if they all have identical "Edit" or "Delete" aria-labels, making it impossible for screen reader users to know which row's action they are triggering.
+**Action:** When adding aria-labels to icon-only action buttons in repeating elements, always inject row-specific context (e.g., `aria-label={`Edit transaction from ${t.description}`}`) and mirror it with a native `title` attribute for visual hover tooltips. Also remember to add `aria-hidden="true"` to the inner icons to prevent redundant screen reader announcements.
