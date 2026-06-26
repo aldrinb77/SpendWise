@@ -1,0 +1,3 @@
+## 2026-06-26 - Contextual ARIA Labels for Repeating Icon Buttons
+**Learning:** When using icon-only buttons in repeating structures (like data tables), static `aria-label` attributes aren't sufficient. Screen reader users need row-specific context to distinguish between identical actions. Injecting row data (like a transaction description or ID) into the `aria-label` and `title` is critical for accessibility.
+**Action:** Always map row data into `aria-label` strings for icon-only action buttons within loops (e.g., `aria-label="Edit ${item.description}"`). Additionally, always add `aria-hidden="true"` to the nested icons to prevent redundant screen reader announcements.

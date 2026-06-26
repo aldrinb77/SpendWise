@@ -111,8 +111,10 @@ export function Sidebar() {
           <button 
             onClick={handleLogout}
             className="flex items-center justify-center h-10 rounded-xl bg-slate-900/[0.03] border border-slate-900/5 text-slate-900/60 hover:text-rose-400 hover:bg-rose-500/10 transition-all"
+            aria-label="Log out"
+            title="Log out"
           >
-            <LogOut className="h-4 w-4" />
+            <LogOut className="h-4 w-4" aria-hidden="true" />
           </button>
         </div>
       </div>

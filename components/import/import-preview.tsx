@@ -113,8 +113,10 @@ export default function ImportPreview({ data: initialData, onCancel }: ImportPre
                     <button 
                       onClick={() => handleRemove(i)}
                       className="h-8 w-8 rounded-xl bg-slate-900/5 border border-slate-900/5 flex items-center justify-center text-slate-900/40 hover:text-rose-500 hover:bg-rose-500/10 transition-all"
+                      aria-label={`Remove record ${t.description || "from import"}`}
+                      title={`Remove record ${t.description || "from import"}`}
                     >
-                      <Trash2 size={12} />
+                      <Trash2 size={12} aria-hidden="true" />
                     </button>
                   </td>
                 </tr>
