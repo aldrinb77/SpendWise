@@ -63,14 +63,25 @@ export default function Navbar() {
         </div>
 
         <div className="flex items-center gap-4">
-          <Button variant="ghost" size="icon" className="relative h-10 w-10 rounded-full hover:bg-primary/5">
-            <LucideBell className="h-5 w-5 text-muted-foreground group-hover:text-primary transition-colors" />
+          <Button
+            variant="ghost"
+            size="icon"
+            className="relative h-10 w-10 rounded-full hover:bg-primary/5 focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:outline-none"
+            aria-label="Notifications"
+            title="Notifications"
+          >
+            <LucideBell className="h-5 w-5 text-muted-foreground group-hover:text-primary transition-colors" aria-hidden="true" />
             <span className="absolute top-2.5 right-2.5 flex h-2 w-2 rounded-full bg-rose-500 ring-2 ring-background shadow-pulse" />
           </Button>
 
           <DropdownMenu>
             <DropdownMenuTrigger render={
-              <Button variant="ghost" className="relative h-12 w-12 rounded-full p-0 overflow-hidden hover:scale-105 active:scale-95 transition-all">
+              <Button
+                variant="ghost"
+                className="relative h-12 w-12 rounded-full p-0 overflow-hidden hover:scale-105 active:scale-95 transition-all focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:outline-none"
+                aria-label="User menu"
+                title="User menu"
+              >
                 <Avatar className="h-10 w-10 border-2 border-slate-900/10 shadow-lg">
                   <AvatarImage src="" alt="User" />
                   <AvatarFallback className="bg-gradient-to-br from-primary to-blue-600 text-slate-900 font-black text-xs">JD</AvatarFallback>
