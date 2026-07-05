@@ -1,0 +1,114 @@
+
+ ⛅️ wrangler 4.107.0
+────────────────────
+Attaching additional modules:
+┌──────────────────────────────────────────────────────────────────────┬──────┬─────────────┐
+│ Name                                                                 │ Type │ Size        │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/cache/adaptor.js                              │ esm  │ 2.29 KiB    │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/cache/cache-api.js                            │ esm  │ 0.43 KiB    │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/cache/kv.js                                   │ esm  │ 0.35 KiB    │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/admin/seed.func.js              │ esm  │ 32.02 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/auth/login.func.js              │ esm  │ 33.27 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/auth/logout.func.js             │ esm  │ 31.13 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/auth/session.func.js            │ esm  │ 31.96 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/auth/signup.func.js             │ esm  │ 33.15 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/categories.func.js              │ esm  │ 33.11 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/dashboard/chart.func.js         │ esm  │ 31.99 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/dashboard/insights.func.js      │ esm  │ 34.40 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/dashboard/summary.func.js       │ esm  │ 32.00 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/import/categorize.func.js       │ esm  │ 33.51 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/import/save.func.js             │ esm  │ 32.53 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/transactions/[id].func.js       │ esm  │ 32.25 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/transactions/ace-delete.func.js │ esm  │ 31.78 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/api/transactions.func.js            │ esm  │ 32.53 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/auth/callback.func.js               │ esm  │ 32.24 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/functions/middleware.func.js                  │ esm  │ 126.72 KiB  │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/manifest/88a389dd6c068190adb2efc795e4063c.js  │ esm  │ 0.62 KiB    │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/webpack/32008adf340a73e9b2fd10c36521b535.js   │ esm  │ 23.88 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/webpack/77c285dafd51b3d1458387a28865ff9a.js   │ esm  │ 273.86 KiB  │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/webpack/afb34ce9f26c7c758cc407e4bc8810b7.js   │ esm  │ 19.45 KiB   │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/webpack/c5d75334b605a52d6d65b01866e0e3dc.js   │ esm  │ 200.14 KiB  │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ __next-on-pages-dist__/webpack/c7b29ab0d82081c9589401a511fcbb8c.js   │ esm  │ 1.58 KiB    │
+├──────────────────────────────────────────────────────────────────────┼──────┼─────────────┤
+│ Total (25 modules)                                                   │      │ 1137.18 KiB │
+└──────────────────────────────────────────────────────────────────────┴──────┴─────────────┘
+✨ Compiled Worker successfully
+✨ Parsed 1 valid header rule.
+Your Worker has access to the following bindings:
+Binding                                                                             Resource                  Mode
+env.KV (KV)                                                                         KV Namespace              local
+env.DB (local-DB)                                                                   D1 Database               local
+env.CF_PAGES ("1")                                                                  Environment Variable      local
+env.CF_PAGES_BRANCH ("jules-2499895330341293153-85908d95")                          Environment Variable      local
+env.CF_PAGES_COMMIT_SHA ("ff0078d6d26c7c959405a8181b5a34c34b922...")                Environment Variable      local
+env.CF_PAGES_URL ("https://ff0078d.expense-tracker.pages...")                       Environment Variable      local
+env.NEXT_PUBLIC_APP_URL ("https://spendwise-b3u.pages.dev")                         Environment Variable      local
+env.NEXT_PUBLIC_SUPABASE_URL ("https://ltxerejwklqpzprlkvlf.supabase...")           Environment Variable      local
+env.NEXT_PUBLIC_SUPABASE_ANON_KEY ("eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9....")      Environment Variable      local
+env.JWT_SECRET ("spendwise_super_secure_jwt_key_2026_xyz")                          Environment Variable      local
+
+⎔ Starting local server...
+[wrangler:info] Ready on http://localhost:8788
+[wrangler:info] GET /transactions 200 OK (62ms)
+[wrangler:info] GET /_next/static/media/636a5ac981f94f8b-s.p.woff2 200 OK (10ms)
+[wrangler:info] GET /_next/static/media/7b0b24f36b1a6d0b-s.p.woff2 200 OK (13ms)
+[wrangler:info] GET /_next/static/css/12f363b7331deb47.css 200 OK (19ms)
+[wrangler:info] GET /_next/static/css/ab51dd55de1cffe7.css 200 OK (21ms)
+[wrangler:info] GET /_next/static/chunks/webpack-f05ee02dae0272bb.js 200 OK (13ms)
+[wrangler:info] GET /_next/static/chunks/29c01411-de00e29ecad3b898.js 200 OK (24ms)
+[wrangler:info] GET /_next/static/chunks/main-app-572a343252d61104.js 200 OK (33ms)
+[wrangler:info] GET /_next/static/chunks/725-7f36af4f2bce02e0.js 200 OK (39ms)
+[wrangler:info] GET /_next/static/chunks/2433-76c4a87502268003.js 200 OK (39ms)
+[wrangler:info] GET /_next/static/chunks/9420-82b049f487af877c.js 200 OK (38ms)
+[wrangler:info] GET /_next/static/chunks/app/layout-1742c4005db456c4.js 200 OK (33ms)
+[wrangler:info] GET /_next/static/chunks/2541-8e81077d4ecca6fc.js 200 OK (25ms)
+[wrangler:info] GET /_next/static/chunks/4309-2fce7e37c5d82092.js 200 OK (16ms)
+[wrangler:info] GET /_next/static/chunks/2035-e1c2231bc4a2a11e.js 200 OK (18ms)
+[wrangler:info] GET /_next/static/chunks/2107-1467e19da13f694e.js 200 OK (16ms)
+[wrangler:info] GET /_next/static/chunks/6604-4fd0f81e5f8841d7.js 200 OK (12ms)
+[wrangler:info] GET /_next/static/chunks/1839-60d2e985c0599bd6.js 200 OK (15ms)
+[wrangler:info] GET /_next/static/chunks/app/(dashboard)/layout-773acf6bfce140fd.js 200 OK (16ms)
+[wrangler:info] GET /_next/static/chunks/app/(dashboard)/transactions/page-c5e9a9618b38878a.js 200 OK (19ms)
+[wrangler:info] GET /dashboard 200 OK (10ms)
+[wrangler:info] GET /import 200 OK (66ms)
+[wrangler:info] GET /insights 200 OK (68ms)
+[wrangler:info] GET /budgets 200 OK (76ms)
+[wrangler:info] GET /auto-debits 200 OK (76ms)
+[wrangler:info] GET /_next/static/chunks/9980-c532bd7c2fca3cee.js 200 OK (65ms)
+[wrangler:info] GET /_next/static/chunks/6369-1fa1c9182bba922c.js 200 OK (46ms)
+[wrangler:info] GET /_next/static/chunks/app/(dashboard)/dashboard/page-91a52335484009d7.js 200 OK (40ms)
+[wrangler:info] GET /settings 404 Not Found (42ms)
+[wrangler:info] GET /_next/static/chunks/147b5626-ccc6f9067a9b1c91.js 200 OK (42ms)
+[wrangler:info] GET /_next/static/chunks/app/(dashboard)/import/page-c03475d37e1fafc3.js 200 OK (59ms)
+[wrangler:info] GET /_next/static/chunks/4347-60922db9dabc80a4.js 200 OK (40ms)
+[wrangler:info] GET /_next/static/chunks/4785-baa0109fe17712f3.js 200 OK (37ms)
+[wrangler:info] GET /_next/static/chunks/app/(dashboard)/insights/page-71b75d860e6171bb.js 200 OK (47ms)
+[wrangler:info] GET /_next/static/chunks/app/(dashboard)/budgets/page-9f3958f534fc93f3.js 200 OK (16ms)
+[wrangler:info] GET /_next/static/chunks/app/(dashboard)/auto-debits/page-34c34c6c9ab3d3bb.js 200 OK (16ms)
+[wrangler:info] GET /api/transactions 200 OK (1956ms)
+[wrangler:info] GET /_next/static/media/9e7b0a821b9dfcb4-s.woff2 200 OK (10ms)
