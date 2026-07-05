@@ -1,0 +1,3 @@
+## 2026-07-05 - Contextual ARIA Labels for Repeating Table Actions
+**Learning:** When adding ARIA labels to icon-only buttons in repeating elements (like tables), contextual row data (e.g., description) must be injected into the label. Additionally, fallback logic matching visual output (e.g., `t.description || 'Vendor'`) must be used to ensure the accessible name correctly aligns with the rendered content, avoiding confusing screen reader announcements.
+**Action:** Always inject unique, verified row data into dynamic `aria-label` attributes and use visually-aligned fallbacks when dealing with mapped tabular data.
