@@ -1,0 +1,3 @@
+## 2024-07-08 - Dynamic ARIA Labels in Tables
+**Learning:** When generating dynamic `aria-label` attributes for row-level actions (like Edit/Delete) in the transaction table, using the row's description property ensures screen reader users can distinguish between identical action buttons. A fallback text (like 'Vendor') is crucial because the description property may be null or empty in real-world local storage data.
+**Action:** Always include contextual row data (e.g., description or ID) in ARIA labels for repeating table action buttons, and provide a robust fallback to align with visually rendered text.
